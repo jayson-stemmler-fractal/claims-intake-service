@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Claims Intake: incoming claim lines</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header>
+  <div class="mark">CI</div>
+  <div><h1>Claims Intake</h1><div class="sub">Professional claim lines</div></div>
+  <span class="tag">Training sample, made-up data</span>
+</header>
+<main>
+  <div class="panel">
+    <div class="paneltop">
+      <div><h2>Incoming claim lines</h2>
+        <p class="hint">Select a line to see it, then process it</p></div>
+      <form method="post" action="/process-all">
+        <button class="secondary" type="submit">Process all</button></form>
+    </div>
+    $incoming_table
+  </div>
+  <div class="panel">
+    $line_panel
+    $member_panel
+  </div>
+</main>
+</body>
+</html>
